@@ -1,20 +1,5 @@
 # 🌱 EcoPilot: Agentic AI Carbon Coach
 
-> 🏆 **1st Prize Winner, PromptWars Hackathon 2026** (Google for Developers × H2S × VYOM Club, NMIET) · **₹10,000** · AI-evaluated score **97.27 / 100** · [See the win](#-recognition)
-
-> **Describe your week in plain words. A Google Gemini agent turns it into a measurable, personalised carbon-reduction plan, and every number comes from audited, tested code, never from the language model.**
-
-[![CI](https://github.com/chinmaymeshram1-wq/promptwar/actions/workflows/ci.yml/badge.svg)](https://github.com/chinmaymeshram1-wq/promptwar/actions/workflows/ci.yml)
-![Tests](https://img.shields.io/badge/tests-112%20passing-brightgreen)
-![Coverage](https://img.shields.io/badge/coverage-93%25-brightgreen)
-![Lighthouse](https://img.shields.io/badge/Lighthouse-100%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-brightgreen)
-![axe](https://img.shields.io/badge/axe-0%20violations-brightgreen)
-![npm audit](https://img.shields.io/badge/npm%20audit-0%20vulnerabilities-brightgreen)
-![Gemini](https://img.shields.io/badge/Google-Gemini%20API-4285F4)
-![Firebase](https://img.shields.io/badge/Google-Firebase-FFCA28)
-![Cloud Run](https://img.shields.io/badge/Google-Cloud%20Run%20ready-4285F4)
-![1st Prize](https://img.shields.io/badge/PromptWars%202026-1st%20Prize-FFD700)
-
 **Live demo:** **https://promptwar-opal.vercel.app** (try **Demo mode** for an instant result, or **AI agent** mode for a Gemini-planned one)
 · **Domain:** Sustainability · **Challenge:** Build Beyond AI, PromptWars Hackathon 2026 (VYOM Club, NMIET)
 
